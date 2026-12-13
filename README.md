@@ -16,6 +16,7 @@ link produce an extra paired bit that no single engine can hold?*
 
 | Stage | What it is | Predictions (written first) | Results | Status |
 |---|---|---|---|---|
+| Stage 2 | Third-tier engines (chains of linked hosts) and the gates AND3, OR3 and more | [PREDICTIONS_STAGE2.md](PREDICTIONS_STAGE2.md) (pushed before any scored run) | - | predictions committed; tests next |
 | Stage 1 | Link little engines from two different hosts: same base (control), different hosts sharing primes (a), different hosts with no prime in common (b). Is there an extra paired bit? | [PREDICTIONS_STAGE1.md](PREDICTIONS_STAGE1.md): the author's predictions first, then Claude's (pushed before any test) | [RESULTS_STAGE1.md](RESULTS_STAGE1.md) | done: **yes**, linked hosts give extra paired bits (88 of 300 networks sharing primes, 62 of 300 sharing none; same base: 0 of 300); Claude 6 of 6; Thomas T1 weak pass, strong fail; T2 pass |
 
 Later stages (a third nested engine built from these networks; AND3 and OR3) follow the author's direction and are
