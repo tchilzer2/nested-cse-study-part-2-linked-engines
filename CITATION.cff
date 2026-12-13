@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Nested CSE study, part 2: linked engines (Stage 1: the extra paired bit)"
-version: "v0.1.0"
+title: "Nested CSE study, part 2: linked engines (Stage 1: the extra paired bit; Stage 2: third-tier engines and AND3, OR3)"
+version: "v0.2.0"
 doi: 10.5281/zenodo.25168078
 date-released: 2026-12-13
 url: "https://github.com/tchilzer2/nested-cse-study-part-2-linked-engines"
@@ -16,6 +16,8 @@ keywords:
   - Chilzer State Engine
   - nested state engine
   - linked engines
+  - reversible logic gates
+  - Toffoli gate
   - Chinese remainder theorem
 references:
   - type: software

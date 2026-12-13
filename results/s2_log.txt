@@ -1,0 +1,50 @@
+4-host done 4 s
+5-host done 15 s
+AND3 True 15 s
+OR3 True 15 s
+MAJ3 True 15 s
+PARITY3 True 15 s
+NAND3 True 15 s
+NOR3 True 16 s
+MINORITY3 True 16 s
+XNOR3 True 16 s
+AND4 True 20 s
+OR4 True 24 s
+NAND4 True 28 s
+NOR4 True 33 s
+AND3 target True
+{
+ "score": {
+  "E1": true,
+  "E2": true,
+  "E3": true,
+  "E4": true,
+  "E5": true,
+  "E6": true,
+  "E7": true,
+  "T3": true,
+  "T4": true
+ },
+ "named4": {
+  "AND3": 131,
+  "OR3": 131,
+  "MAJ3": 50,
+  "PARITY3": 28,
+  "NAND3": 131,
+  "NOR3": 131,
+  "MINORITY3": 50,
+  "XNOR3": 28
+ },
+ "named5": {
+  "AND4": 109,
+  "OR4": 109,
+  "NAND4": 109,
+  "NOR4": 109
+ },
+ "mux": 0,
+ "distinct": [
+  182,
+  1412
+ ],
+ "seconds": 33
+}
