@@ -1,0 +1,39 @@
+# Nested CSE study, part 2: linked engines
+
+*An investigation by Thomas Michael Chilzer Jr. (Chilzer Quantum Labs). Part 1 built engines made of engines as trees,
+and proved that one engine over n parts always holds n − 1 write bits plus one free bit. Part 2 starts from the
+author's next idea: link little engines that belong to **different** host engines, without merging the hosts. Does the
+link produce an extra paired bit that no single engine can hold?*
+
+**Part 1** (Report 1, Step 2 proofs, Step 3 carry law and gate toybox): DOI
+[10.5281/zenodo.25096176](https://doi.org/10.5281/zenodo.25096176) ·
+[github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits](https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits)
+· **Who did what** [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
+
+### Start here
+
+| Stage | What it is | Predictions (written first) | Results | Status |
+|---|---|---|---|---|
+| Stage 1 | Link little engines from two different hosts: same base (control), different hosts sharing primes (a), different hosts with no prime in common (b). Is there an extra paired bit? | [PREDICTIONS_STAGE1.md](PREDICTIONS_STAGE1.md): the author's predictions first, then Claude's (pushed before any test) | - | predictions committed; tests next |
+
+Later stages (a third nested engine built from these networks; AND3 and OR3) follow the author's direction and are
+pre-registered the same way.
+
+## Files
+
+| Path | What |
+|---|---|
+| `ncse/` | the nested engine and the CSE toolkit, carried over unchanged from part 1 v0.3.0 |
+| `data/` | the certified parts catalog and node certificates, from part 1 |
+| `experiments/`, `tests/`, `results/` | Stage 1 code, tests and results (added after the predictions) |
+
+## License
+
+Code: PolyForm Noncommercial 1.0.0 ([LICENSE.md](LICENSE.md)). Documents, results and data: CC BY-NC 4.0
+([LICENSE-DOCS.md](LICENSE-DOCS.md)). Both with the Stewardship & Peace Clause ([STEWARDSHIP.md](STEWARDSHIP.md)).
+Commercial use requires a written agreement with the author. Trademarks: [TRADEMARKS.md](TRADEMARKS.md).
+
+Idea and direction: Thomas Michael Chilzer Jr. Code, tests and reports: Claude (Anthropic, Claude Opus 5.5), AI
+contributor, directed and reviewed by the author.
+
+Contact: [github.com/tchilzer2](https://github.com/tchilzer2) · tchilzer2@gmail.com · Discord: lightsoldier1779

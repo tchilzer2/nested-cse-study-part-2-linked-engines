@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Nested CSE study, part 2: linked engines"
+version: "v0.0.1"
+date-released: 2026-12-13
+url: "https://github.com/tchilzer2/nested-cse-study-part-2-linked-engines"
+repository-code: "https://github.com/tchilzer2/nested-cse-study-part-2-linked-engines"
+type: software
+authors:
+  - family-names: "Chilzer"
+    given-names: "Thomas Michael"
+    name-suffix: "Jr."
+license: "PolyForm-Noncommercial-1.0.0"
+keywords:
+  - Chilzer State Engine
+  - nested state engine
+  - linked engines
+  - Chinese remainder theorem
+references:
+  - type: software
+    title: "Nested CSE study: engines made of CSE bits"
+    doi: 10.5281/zenodo.25096176
+    authors:
+      - family-names: "Chilzer"
+        given-names: "Thomas Michael"
+        name-suffix: "Jr."
