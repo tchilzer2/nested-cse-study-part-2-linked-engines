@@ -5,6 +5,8 @@ and proved that one engine over n parts always holds n − 1 write bits plus one
 author's next idea: link little engines that belong to **different** host engines, without merging the hosts. Does the
 link produce an extra paired bit that no single engine can hold?*
 
+**DOI** [10.5281/zenodo.25168078](https://doi.org/10.5281/zenodo.25168078) (all versions; v0.1.0: [10.5281/zenodo.25168079](https://doi.org/10.5281/zenodo.25168079)) · **Cite** [CITATION.cff](CITATION.cff)
+
 **Part 1** (Report 1, Step 2 proofs, Step 3 carry law and gate toybox): DOI
 [10.5281/zenodo.25096176](https://doi.org/10.5281/zenodo.25096176) ·
 [github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits](https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits)
