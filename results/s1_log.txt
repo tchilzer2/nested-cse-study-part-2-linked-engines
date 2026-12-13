@@ -1,0 +1,62 @@
+C2 12 of 12 ; vectors per network 286654464
+C1 300 of 300
+a done 561 s
+b done 670 s
+{
+ "score": {
+  "C1": true,
+  "C2": true,
+  "C3": true,
+  "C4": true,
+  "C5": true,
+  "C6": true,
+  "T1_weak": true,
+  "T1_strong": false,
+  "T2": true
+ },
+ "a": {
+  "networks": 300,
+  "hosts_ok": 300,
+  "F_even": 88,
+  "F_odd_above_1": 111,
+  "F_1": 101,
+  "max_v2_F": 6,
+  "v2_F_counts": {
+   "0": 212,
+   "1": 53,
+   "2": 16,
+   "3": 13,
+   "4": 4,
+   "5": 1,
+   "6": 1
+  },
+  "share_F_even": 29.33,
+  "c3_networks": 108,
+  "c3_dial_ok": 108,
+  "c3_states_ok": 108,
+  "c3_spot_ok": 108,
+  "c4_steps_ok": 300,
+  "c4_cycle_ok": 300
+ },
+ "b": {
+  "networks": 300,
+  "hosts_ok": 300,
+  "F_even": 62,
+  "F_odd_above_1": 74,
+  "F_1": 164,
+  "max_v2_F": 4,
+  "v2_F_counts": {
+   "0": 238,
+   "1": 5,
+   "3": 1,
+   "4": 56
+  },
+  "share_F_even": 20.67,
+  "c3_networks": 203,
+  "c3_dial_ok": 203,
+  "c3_states_ok": 203,
+  "c3_spot_ok": 203,
+  "c4_steps_ok": 300,
+  "c4_cycle_ok": 300
+ }
+}
