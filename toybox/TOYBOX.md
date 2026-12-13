@@ -1,6 +1,6 @@
 # Toybox, part 2: gates on third-tier engines (chains of linked hosts)
 
-One data sheet per gate: the scored chain with the smallest G that computes it, built and checked plane by plane. See RESULTS_STAGE2.md.
+One data sheet per gate: the scored chain with the smallest G that computes it, built and checked plane by plane. The gate is made by the half-circle readout of the phase; one link already gives AND3 and OR3, and the chain adds gates with unequal inputs. See RESULTS_STAGE2.md and ERRATA.md.
 
 | Gate | Sheet | Hosts | G | Exact |
 |---|---|---|---|---|
@@ -16,4 +16,4 @@ One data sheet per gate: the scored chain with the smallest G that computes it, 
 | OR4 | [TOY-4L-OR4.md](TOY-4L-OR4.md) | 5 | 2,592 | yes |
 | NAND4 | [TOY-4L-NAND4.md](TOY-4L-NAND4.md) | 5 | 2,592 | yes |
 | NOR4 | [TOY-4L-NOR4.md](TOY-4L-NOR4.md) | 5 | 2,592 | yes |
-| AND3, Toffoli form | [TOY-3L-AND3-TOFFOLI.md](TOY-3L-AND3-TOFFOLI.md) | 4 | 4,320 | yes |
+| AND3, target form | [TOY-3L-AND3-TOFFOLI.md](TOY-3L-AND3-TOFFOLI.md) | 4 | 4,320 | yes |

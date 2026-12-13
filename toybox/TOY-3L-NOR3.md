@@ -1,6 +1,6 @@
 # TOY-3L-NOR3: NOR3 on a chain of 4 linked hosts
 
-Part 2, Stage 2 (third-tier engine). Output = 1 when the chain's phase ρ is in the upper half of its circle (ρ ≥ G/2). Controls a, b, c are the link steps of links 1 to 3. Built and checked plane by plane: exact.
+Part 2, Stage 2 (chain of linked hosts). Output = 1 when the chain's phase ρ is in the upper half of its circle (ρ ≥ G/2): the gate is made by this readout, not inside the engine (ERRATA E-S2-2). Controls a, b, c are the link steps of links 1 to 3. Built and checked plane by plane: exact.
 
 | Host | Parts ([[p1, p2], p3]; little engine = p1, p2) | Pattern | Period L_H | Little engine period |
 |---|---|---|---|---|
@@ -11,19 +11,19 @@ Part 2, Stage 2 (third-tier engine). Output = 1 when the chain's phase ρ is in 
 
 | Link | g (gcd of little engines) | Step on the phase circle (g/2 mod G) | Dial setting k (program) |
 |---|---|---|---|
-| 1 (control a) | 1,620 | 810 | 0 |
-| 2 (control b) | 324 | 162 | 64 |
-| 3 (control c) | 288 | 144 | 16 |
+| 1 (control a) | 1,620 | 810 | 4 |
+| 2 (control b) | 324 | 162 | 40 |
+| 3 (control c) | 288 | 144 | 20 |
 
-G = 4,320; start phase ρ0 = 2,160; half circle at 2,160.
+G = 4,320; start phase ρ0 = 2,232; half circle at 2,160.
 
 | a | b | c | ρ | output |
 |---|---|---|---|---|
-| 0 | 0 | 0 | 2,160 | 1 |
-| 0 | 0 | 1 | 2,016 | 0 |
-| 0 | 1 | 0 | 1,998 | 0 |
-| 0 | 1 | 1 | 1,854 | 0 |
-| 1 | 0 | 0 | 1,350 | 0 |
-| 1 | 0 | 1 | 1,206 | 0 |
-| 1 | 1 | 0 | 1,188 | 0 |
-| 1 | 1 | 1 | 1,044 | 0 |
+| 0 | 0 | 0 | 2,232 | 1 |
+| 0 | 0 | 1 | 2,088 | 0 |
+| 0 | 1 | 0 | 2,070 | 0 |
+| 0 | 1 | 1 | 1,926 | 0 |
+| 1 | 0 | 0 | 1,422 | 0 |
+| 1 | 0 | 1 | 1,278 | 0 |
+| 1 | 1 | 0 | 1,260 | 0 |
+| 1 | 1 | 1 | 1,116 | 0 |

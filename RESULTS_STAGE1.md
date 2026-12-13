@@ -6,10 +6,16 @@ and predictions T1 to T4:** Thomas Michael Chilzer Jr. · **Definitions, predict
 report:** Claude (Anthropic, Claude Opus 5.5), AI contributor, directed and reviewed by the author · **Version:** v0.1.0 · **DOI:**
 [10.5281/zenodo.25168079](https://doi.org/10.5281/zenodo.25168079) (all versions: [10.5281/zenodo.25168078](https://doi.org/10.5281/zenodo.25168078))
 
+> **Corrections after an independent review (v0.2.1):** see [ERRATA.md](ERRATA.md). Results unchanged; wording
+> corrected on what the extra states are (E-S1-1), on checks that could not fail (E-S1-2, E-S1-3), and C3 was run plane
+> by plane afterwards (E-S1-2).
+
 ## The answer
 
-**Yes: linking little engines from two different hosts, without merging the hosts, produces extra paired bits that no
-single engine over the same parts can hold.** They appeared in both readings of "different base structures": in 88
+**Yes: linking little engines from two different hosts, without merging the hosts, produces extra paired bits that a
+merged engine over the same parts does not have.** The network is looser than the merged engine: every merged state is
+a network state, and the extra states come from dropping the requirement that all six parts share ticks. (With no link
+at all, the two hosts would hold far more: 16 · G states, 193,536 in the worked example below.) They appeared in both readings of "different base structures": in 88
 of 300 networks whose hosts share primes (arm a) and in 62 of 300 whose hosts share no prime at all (arm b). Linking
 two little engines inside one host (arm i, same base) never adds anything: 300 of 300.
 
@@ -31,8 +37,8 @@ that are not bits.
 | T3, T4 | Thomas: a third nested engine from these; AND3 and OR3 | not tested in Stage 1 (later stages) |
 | C1 | Same base adds nothing | **pass**: 300 of 300 hosts keep the link two-state in all 32 write patterns (600 plane-by-plane rechecks) |
 | C2 | Count law by brute force, no CRT | **pass**: 12 of 12 small networks, each over all 286,654,464 offset vectors, joint ticks found by scanning the clock |
-| C3 | Count law on sampled networks (G ≤ 20,000) | **pass**: 108 of 108 in arm (a), 203 of 203 in arm (b), every pair of write patterns |
-| C4 | Dial law: steps of g_link/2 keep the link two-state; the cycle is exactly 2F steps | **pass**: 300 of 300 in each arm, plane by plane |
+| C3 | Count law on sampled networks (G ≤ 20,000) | **pass as a consistency check**: 108 of 108 in arm (a), 203 of 203 in arm (b), every pair of write patterns. Not as pre-registered: the count used the CRT rule, not plane-by-plane joint ticks (ERRATA E-S1-2). Run afterwards plane by plane on 9,600 sampled shifts: 9,600 of 9,600 agree |
+| C4 | Dial law: steps of g_link/2 keep the link two-state; the cycle is exactly 2F steps | **pass**: 300 of 300 in each arm. Plane by plane only for steps 0, 1 and 2 of one pattern pair; the cycle length is an arithmetic identity, not a finding (ERRATA E-S1-3) |
 | C5 | Extra paired bits in both arms | **pass** |
 | C6 | Shares within 15 points of each other | **pass**: 29.33% against 20.67% (8.66 points) |
 
@@ -60,11 +66,11 @@ period has 6 factors of 2, so it lifts its host high in 2s while the little engi
 2) keep the link low.
 
 **Sharing primes is not what decides it.** Arms (a) and (b) differ by 8.66 points, and in all 600 networks the extra
-bits are exactly the factors of 2 described above. Whether the hosts share a prime plane changes the periods, and
+bits are exactly the factors of 2 described above (an arithmetic identity once F is known, not a separate finding). Whether the hosts share a prime plane changes the periods, and
 through them F, but nothing beyond that.
 
-**Shape of the bits.** The relative dial between the hosts is one cycle of 2F positions (C4: the cycle length was
-exactly 2F in all 600 networks). So the extra bits behave like a counter: stepping one position along the dial can
+**Shape of the bits.** The relative dial between the hosts is one cycle of 2F positions (by arithmetic: a step of
+g/2 on a circle of G has order 2F). So the extra bits behave like a counter: stepping one position along the dial can
 change several bits at once, as adding 1 does. Only the half-way move returns to the start after two moves. They are
 not independent switches.
 
@@ -75,8 +81,9 @@ L_UA = 12,096, L_UB = 18,144, so G = 12,096, g = 6,048 and F = 2. Merged, the si
 
 ## What this means
 
-* Thomas's central prediction holds. A single engine, however nested, is capped at n − 1 write bits plus one free bit
-  (part 1). Two hosts linked through their little engines break that cap.
+* Thomas's central prediction holds as scored. A single engine, however nested, is capped at n − 1 write bits plus one
+  free bit (part 1). Two hosts linked through their little engines are not one engine, so that cap does not apply to
+  them: they keep a relative dial the merged engine pins.
 * What creates the bit is that **the hosts are not merged**, together with the factor-of-2 condition. Two different
   hosts are needed, but they do not need different primes.
 * For building: to get k extra paired bits, pick two hosts whose periods both carry at least k more factors of 2 than
@@ -89,3 +96,4 @@ L_UA = 12,096, L_UB = 18,144, so G = 12,096, g = 6,048 and F = 2. Merged, the si
 `python experiments/s1_links.py` (about 11 minutes; prints every score), then `python experiments/verify_stage1.py`
 (checks every number in this file against `results/S1_results.json` and `results/S1_networks.jsonl`). Tests:
 `python -m pytest tests`. The unit tests in `tests/test_links.py` were written after the predictions were committed.
+Plane-by-plane link check: `python experiments/s1_supplement.py` (about 6 minutes; `results/S1_supplement.json`).

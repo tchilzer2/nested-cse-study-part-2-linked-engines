@@ -1,6 +1,6 @@
 # TOY-3L-NAND3: NAND3 on a chain of 4 linked hosts
 
-Part 2, Stage 2 (third-tier engine). Output = 1 when the chain's phase ρ is in the upper half of its circle (ρ ≥ G/2). Controls a, b, c are the link steps of links 1 to 3. Built and checked plane by plane: exact.
+Part 2, Stage 2 (chain of linked hosts). Output = 1 when the chain's phase ρ is in the upper half of its circle (ρ ≥ G/2): the gate is made by this readout, not inside the engine (ERRATA E-S2-2). Controls a, b, c are the link steps of links 1 to 3. Built and checked plane by plane: exact.
 
 | Host | Parts ([[p1, p2], p3]; little engine = p1, p2) | Pattern | Period L_H | Little engine period |
 |---|---|---|---|---|
@@ -11,19 +11,19 @@ Part 2, Stage 2 (third-tier engine). Output = 1 when the chain's phase ρ is in 
 
 | Link | g (gcd of little engines) | Step on the phase circle (g/2 mod G) | Dial setting k (program) |
 |---|---|---|---|
-| 1 (control a) | 1,620 | 810 | 6 |
-| 2 (control b) | 324 | 162 | 60 |
-| 3 (control c) | 288 | 144 | 10 |
+| 1 (control a) | 1,620 | 810 | 10 |
+| 2 (control b) | 324 | 162 | 36 |
+| 3 (control c) | 288 | 144 | 14 |
 
-G = 4,320; start phase ρ0 = 3,132; half circle at 2,160.
+G = 4,320; start phase ρ0 = 3,204; half circle at 2,160.
 
 | a | b | c | ρ | output |
 |---|---|---|---|---|
-| 0 | 0 | 0 | 3,132 | 1 |
-| 0 | 0 | 1 | 2,988 | 1 |
-| 0 | 1 | 0 | 2,970 | 1 |
-| 0 | 1 | 1 | 2,826 | 1 |
-| 1 | 0 | 0 | 2,322 | 1 |
-| 1 | 0 | 1 | 2,178 | 1 |
-| 1 | 1 | 0 | 2,160 | 1 |
-| 1 | 1 | 1 | 2,016 | 0 |
+| 0 | 0 | 0 | 3,204 | 1 |
+| 0 | 0 | 1 | 3,060 | 1 |
+| 0 | 1 | 0 | 3,042 | 1 |
+| 0 | 1 | 1 | 2,898 | 1 |
+| 1 | 0 | 0 | 2,394 | 1 |
+| 1 | 0 | 1 | 2,250 | 1 |
+| 1 | 1 | 0 | 2,232 | 1 |
+| 1 | 1 | 1 | 2,088 | 0 |

@@ -35,7 +35,11 @@ has(f"300 of 300 hosts keep the link two-state in all 32 write patterns ({r['arm
 has("12 of 12 small networks, each over all 286,654,464 offset vectors",
     sc["C2"] and len(r["c2"]["networks"]) == 12 and r["c2"]["vectors_per_network"] == 286654464)
 has(f"{a['c3_networks']} of {a['c3_networks']} in arm (a), {b['c3_networks']} of {b['c3_networks']} in arm (b)", sc["C3"])
-has("300 of 300 in each arm, plane by plane", sc["C4"] and a["c4_cycle_ok"] == b["c4_cycle_ok"] == 300)
+has("300 of 300 in each arm. Plane by plane only for steps 0, 1 and 2 of one pattern pair", sc["C4"] and a["c4_cycle_ok"] == b["c4_cycle_ok"] == 300)
+sup = json.loads((ROOT / "results" / "S1_supplement.json").read_text(encoding="utf-8"))
+has(f"Run afterwards plane by plane on {sup['shifts_checked']:,} sampled shifts: {sup['agree']:,} of {sup['shifts_checked']:,} agree",
+    sup["agree"] == sup["shifts_checked"] and not sup["disagreements"])
+has("16 · G states, 193,536 in the worked example below", 16 * 12096 == 193536)
 has(f"{a['share_F_even']}% against {b['share_F_even']}% ({round(a['share_F_even'] - b['share_F_even'], 2)} points)", sc["C6"])
 has("Claude: 6 of 6", r["claude_passed"] == 6)
 st = sorted({int(x["states"]) for x in r["c2"]["networks"]})
@@ -61,7 +65,7 @@ has(f"L_A = {ex['L_A']:,}, L_B = {ex['L_B']:,}, L_UA = {ex['L_UA']:,}, L_UB = {e
     f"g = {ex['g']:,} and F = {ex['F']}", ex["F"] == 2 and ex["states"] == 64)
 has("Merged, the six parts hold 32 states; linked, they hold 64")
 
-total = 22
+total = 24
 print(f"{total - len(fails)} of {total} Stage 1 checks pass")
 for f in fails:
     print("FAIL:", f[:110])

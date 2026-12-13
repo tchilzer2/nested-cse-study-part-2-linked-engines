@@ -1,6 +1,6 @@
 # TOY-3L-PARITY3: PARITY3 on a chain of 4 linked hosts
 
-Part 2, Stage 2 (third-tier engine). Output = 1 when the chain's phase ρ is in the upper half of its circle (ρ ≥ G/2). Controls a, b, c are the link steps of links 1 to 3. Built and checked plane by plane: exact.
+Part 2, Stage 2 (chain of linked hosts). Output = 1 when the chain's phase ρ is in the upper half of its circle (ρ ≥ G/2): the gate is made by this readout, not inside the engine (ERRATA E-S2-2). Controls a, b, c are the link steps of links 1 to 3. Built and checked plane by plane: exact.
 
 | Host | Parts ([[p1, p2], p3]; little engine = p1, p2) | Pattern | Period L_H | Little engine period |
 |---|---|---|---|---|

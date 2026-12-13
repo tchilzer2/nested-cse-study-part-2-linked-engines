@@ -1,0 +1,42 @@
+{
+ "one_link": {
+  "networks": 600,
+  "AND3": 309,
+  "OR3": 309,
+  "MAJ3": 335,
+  "AND4": 269,
+  "OR4": 269,
+  "all_symmetric": true,
+  "F_even": {
+   "AND3": 124,
+   "n": 150
+  },
+  "F_odd": {
+   "AND3": 185,
+   "n": 450
+  },
+  "distinct_functions3": 12
+ },
+ "chains": {
+  "chains": 300,
+  "distinct_functions3": 182,
+  "nonsymmetric_functions": 166,
+  "chains_with_a_nonsymmetric_function": 290,
+  "symmetric_functions_in_chains": 16
+ },
+ "degenerate_split": {
+  "AND3": {
+   "nondegenerate": 195,
+   "nondegenerate_with": 131,
+   "degenerate": 105,
+   "degenerate_with": 0
+  },
+  "AND4": {
+   "nondegenerate": 181,
+   "nondegenerate_with": 109,
+   "degenerate": 119,
+   "degenerate_with": 0
+  }
+ },
+ "seconds": 4
+}

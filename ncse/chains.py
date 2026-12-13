@@ -118,7 +118,8 @@ def bases(c: Chain) -> dict:
 
 
 def reachable_functions(c: Chain) -> dict:
-    """Every function some program computes: {table: (pats, rho)} with a witness start phase."""
+    """Every function some program computes: {table: (pats, rho)}. The witness start phase is the reachable phase
+    nearest the middle of its interval, so gadgets do not sit on the half-circle boundary."""
     B = bases(c)
     res = {}
     for pats, b in B.items():
@@ -136,11 +137,18 @@ def reachable_functions(c: Chain) -> dict:
         f = function_at(c, lo)
         if f in out:
             continue
+        best = None
+        mid = (lo + hi) / 2
         for r, (pats, b) in res.items():
-            x = lo + ((r - lo) % c.delta)
-            if x < hi:
-                out[f] = (pats, x % c.G)
-                break
+            first = lo + ((r - lo) % c.delta)
+            if first >= hi:
+                continue
+            last = first + ((hi - 1 - first) // c.delta) * c.delta
+            x = min(last, max(first, first + round((mid - first) / c.delta) * c.delta))
+            if best is None or abs(x - mid) < abs(best[1] - mid):
+                best = (pats, x)
+        if best:
+            out[f] = (best[0], best[1] % c.G)
     return out
 
 

@@ -2,15 +2,15 @@
 5-host done 15 s
 AND3 True 15 s
 OR3 True 15 s
-MAJ3 True 15 s
-PARITY3 True 15 s
-NAND3 True 15 s
+MAJ3 True 16 s
+PARITY3 True 16 s
+NAND3 True 16 s
 NOR3 True 16 s
 MINORITY3 True 16 s
 XNOR3 True 16 s
 AND4 True 20 s
 OR4 True 24 s
-NAND4 True 28 s
+NAND4 True 29 s
 NOR4 True 33 s
 AND3 target True
 {

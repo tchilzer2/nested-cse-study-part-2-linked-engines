@@ -15,3 +15,11 @@ Everyone who helps this work is credited by name. This file is where that credit
 |---|---|
 | **Thomas Michael Chilzer Jr.** (author) | The direction: build third-tier engines from combinations of linked networks and try for AND3, OR3 and gates like them; add them to the toy box; predictions T3 and T4 |
 | **Claude** (Anthropic, Claude Opus 5.5), AI contributor | The chain construction, the phase readout and the program idea; predictions E1 to E7; `ncse/chains.py`, the tests, the runs, the toybox data sheets, the checker and RESULTS_STAGE2.md, directed and reviewed by the author |
+
+## Review and corrections (v0.2.1)
+
+| Who | What |
+|---|---|
+| **Thomas Michael Chilzer Jr.** (author) | Asked for an independent fresh review before moving on |
+| **Claude** (Anthropic), fresh-context reviewer | Reviewed v0.2.0 cold: found that one link already gives AND3 (the chain is not what makes it), that the AND is in the readout, the wrong even-fraction explanation, C3 not run as written, checks that could not fail, and boundary-sitting gadgets; recomputed the AND3 gadget independently |
+| **Claude** (Anthropic, Claude Opus 5.5), AI contributor | ERRATA.md, the supplements (`s1_supplement.py`, `s2_supplement.py`), the mid-interval witness, the corrected reports and checkers |

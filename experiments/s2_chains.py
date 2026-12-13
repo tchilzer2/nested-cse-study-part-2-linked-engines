@@ -155,8 +155,8 @@ def sheet(gd, tag):
     n = gd["n_controls"]
     letters = "abcd"[:n]
     L = [f"# TOY-{tag}-{gd['name']}: {gd['name']} on a chain of {n + 1} linked hosts", "",
-         f"Part 2, Stage 2 (third-tier engine). Output = 1 when the chain's phase ρ is in the upper half of its circle "
-         f"(ρ ≥ G/2). Controls {', '.join(letters)} are the link steps of links 1 to {n}. Built and checked plane by "
+         f"Part 2, Stage 2 (chain of linked hosts). Output = 1 when the chain's phase ρ is in the upper half of its "
+         f"circle (ρ ≥ G/2): the gate is made by this readout, not inside the engine (ERRATA E-S2-2). Controls {', '.join(letters)} are the link steps of links 1 to {n}. Built and checked plane by "
          f"plane: {'exact' if gd['exact'] else 'NOT exact'}.", "",
          "| Host | Parts ([[p1, p2], p3]; little engine = p1, p2) | Pattern | Period L_H | Little engine period |",
          "|---|---|---|---|---|"]
@@ -179,9 +179,10 @@ for nm, gd in gadgets.items():
 if toff:
     t = dict(toff)
     t["name"] = "AND3"
-    L = [f"# TOY-3L-AND3-TOFFOLI: target = w_t XOR AND3(a, b, c) on a chain of 4 linked hosts", "",
+    L = [f"# TOY-3L-AND3-TOFFOLI: target form, output = w_t XOR AND3(a, b, c), on a chain of 4 linked hosts", "",
          f"The target bit w_t moves the last link {toff['target_k']} more steps along its dial, which moves the phase "
-         f"by G/2 and flips the half circle. Checked plane by plane on all 16 patterns: "
+         f"by G/2 and flips the half circle (a target form in the style of a Toffoli gate; full reversibility is not "
+         f"shown). Checked plane by plane on all 16 patterns: "
          f"{'exact' if toff['exact'] else 'NOT exact'}.", "",
          "Hosts: " + "; ".join(f"H{i} = [[{h[0]}, {h[1]}], {h[2]}] (pattern {toff['pats'][i]})"
                               for i, h in enumerate(toff["hosts"])) + ".",
@@ -224,14 +225,15 @@ S["seconds"] = round(time.time() - t0)
 (RESULTS / "S2_results.json").write_text(json.dumps(S, indent=1), encoding="utf-8")
 idx = ["# Toybox, part 2: gates on third-tier engines (chains of linked hosts)", "",
        "One data sheet per gate: the scored chain with the smallest G that computes it, built and checked plane by "
-       "plane. See RESULTS_STAGE2.md.", "", "| Gate | Sheet | Hosts | G | Exact |", "|---|---|---|---|---|"]
+       "plane. The gate is made by the half-circle readout of the phase; one link already gives AND3 and OR3, and the chain "
+       "adds gates with unequal inputs. See RESULTS_STAGE2.md and ERRATA.md.", "", "| Gate | Sheet | Hosts | G | Exact |", "|---|---|---|---|---|"]
 for nm, gd in gadgets.items():
     if gd:
         tag = "3L" if nm in N3 else "4L"
         idx.append(f"| {nm} | [TOY-{tag}-{nm}.md](TOY-{tag}-{nm}.md) | {gd['n_controls'] + 1} | {gd['G']:,} | "
                    f"{'yes' if gd['exact'] else 'NO'} |")
 if toff:
-    idx.append(f"| AND3, Toffoli form | [TOY-3L-AND3-TOFFOLI.md](TOY-3L-AND3-TOFFOLI.md) | 4 | {toff['G']:,} | "
+    idx.append(f"| AND3, target form | [TOY-3L-AND3-TOFFOLI.md](TOY-3L-AND3-TOFFOLI.md) | 4 | {toff['G']:,} | "
                f"{'yes' if toff['exact'] else 'NO'} |")
 (TOY / "TOYBOX.md").write_text("\n".join(idx) + "\n", encoding="utf-8")
 (TOY / "TOYBOX.json").write_text(json.dumps(dict(gadgets=gadgets, toffoli=toff), indent=1), encoding="utf-8")
