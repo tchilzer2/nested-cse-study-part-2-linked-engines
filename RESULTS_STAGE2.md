@@ -3,7 +3,8 @@
 **Study:** Nested CSE study, part 2: linked engines · **Run:** 2026-12-13 · **Predictions:**
 [PREDICTIONS_STAGE2.md](PREDICTIONS_STAGE2.md), pushed to GitHub (commit 4686c7a) before any scored run · **Direction
 and predictions T3, T4:** Thomas Michael Chilzer Jr. · **Definitions, predictions E1 to E7, code, runs, toybox and this
-report:** Claude (Anthropic, Claude Opus 5.5), AI contributor, directed and reviewed by the author
+report:** Claude (Anthropic, Claude Opus 5.5), AI contributor, directed and reviewed by the author · **Version:** v0.2.0 · **DOI:**
+[10.5281/zenodo.25168526](https://doi.org/10.5281/zenodo.25168526) (all versions: [10.5281/zenodo.25168078](https://doi.org/10.5281/zenodo.25168078))
 
 ## The answer
 
