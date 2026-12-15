@@ -9,6 +9,9 @@ The following are trademarks of Thomas Michael Chilzer Jr.:
   around the 1/7 sign (1 in black, the slash in gold, 7 in white), with a gold C between the sign and the wave): the name
   and logo for all of his quantum work
 - **Chilzer State Engine™**
+- **Chilzer Clockworks Studio™** and the **Chilzer Clockworks Studio logo** (a turning gear around a gold C, with a
+  pulsing light at its heart): his IDE for the Chilzer State Engine (wheels, cogs, windups, linkages, gizmos, toybox)
+- **Chilzer Quantum State Clockworks™**, the former name of Chilzer Clockworks Studio
 - **Chilzer QPU Doctor™** and the **Chilzer QPU Doctor logo** (a patch of a qubit lattice with one flagged qubit being
   probed, held by a gold C; the wordmark sets QPU in black and Doctor in white)
 - **Chilzer AI™**
