@@ -37,7 +37,7 @@ For this stage:
   smallest shift that makes link i two-state. Any multiple of g_i / 2 keeps link i two-state (Stage 1), so every
   setting below is valid by construction (checked anyway, E2).
 * **Controls** w_i (one per link): writing w_i = 1 moves the link one step along its dial: the link's own write
-  (Lemma 2 shift g_i / 2), applied as one step of the Stage 1 counter.
+  (the Write Lemma's shift g_i / 2), applied as one step of the Stage 1 counter.
 * **Program:** the four hosts' patterns and the dial settings k_i. These are the extra paired bits from Stage 1 and the
   hosts' own bits: they choose which gate the chain computes.
 * **Readout (phase):** X(H) is a host's anchor tick: its joint tick at which its first part with the most factors of 2

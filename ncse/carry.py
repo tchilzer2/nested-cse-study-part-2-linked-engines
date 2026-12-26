@@ -162,7 +162,7 @@ def predicted_config(tree: Tree, bits, wrap_list: list[dict] | None = None) -> t
     """Leaf states (up to the root free bit) from the tree shape, the write bits and the wrap bits only.
 
     Inside every little CSE: start with each child's own vector (normalised so its anchor leaf reads 0); a written
-    child k with bit 1 has its carrier leaves flipped (Lemma 2); every wrap flip flips its recorded leaves; finally the
+    child k with bit 1 has its carrier leaves flipped (the Write Lemma); every wrap flip flips its recorded leaves; finally the
     node's vector is normalised so the node's anchor leaf reads 0. No ticks or CRT are used here; the wrap bits come
     from `wraps` (or are all 0 for the canonical map).
     """
@@ -233,7 +233,7 @@ def tick_law(units: list[Part], unit_leaves=None, unit_leaf_offs=None) -> dict:
         tau(w) = tau0 + sum_i w_i D_i  (mod L),  D_i = CRT(T_i/2 - h_i mod T_i ; 0 mod T_j, j != i),
 
     one D per written unit, in CSE.written order; tau0 from the all-zero write. Writing unit i moves it by h_i and
-    flips its state (Lemma 2) while the anchor unit (the first carrier) and every other unit keep theirs: the tick
+    flips its state (the Write Lemma) while the anchor unit (the first carrier) and every other unit keep theirs: the tick
     that does this is t + D_i. unit_leaves / unit_leaf_offs: leaves of each unit and their offsets inside it
     (default: every unit is a catalog part, its own single leaf).
     """

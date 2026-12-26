@@ -8,7 +8,7 @@ tests:** Claude (Anthropic, Claude Opus 5.5), AI contributor, directed by the au
 Part 1 of this study (DOI [10.5281/zenodo.25096176](https://doi.org/10.5281/zenodo.25096176), v0.3.0:
 [10.5281/zenodo.25167019](https://doi.org/10.5281/zenodo.25167019)) built engines made of engines as **trees**: every
 little CSE has one parent, and the whole tree is one engine whose parts all share one pair of ticks. It proved that such
-an engine over n parts holds exactly n − 1 write bits and one free bit, however it is nested (Step 2, Theorem 3). Part 2
+an engine over n parts holds exactly n − 1 write bits and one free bit, however it is nested (Step 2, the Bit Conservation Theorem). Part 2
 starts from Thomas's proposal: link little engines that belong to **different** host engines, without merging the
 hosts.
 
@@ -53,7 +53,7 @@ prime planes, and (b) hosts with no prime plane in common.
   and of B's little engine U_B, taken together, are also two-state (they share two joint ticks). The hosts are **not**
   merged: a part of A and a part of B outside the link need not share ticks.
 * **States** are offset vectors of all parts, counted up to one global time shift (every offset moved by the same t).
-  A merged engine over the same n parts has exactly 2^(n−1) states (part 1, Theorem 1).
+  A merged engine over the same n parts has exactly 2^(n−1) states (part 1, the Two-State Theorem).
 * **Relative dial.** Keep A's and B's own configurations and move every part of B by s ticks. A and B stay two-state
   for every s, and s only matters mod G = gcd(L_A, L_B). The values of s mod G that keep the link two-state are the
   network's **relative dial**. In the merged engine the dial has exactly 2 positions (they are the write bit between

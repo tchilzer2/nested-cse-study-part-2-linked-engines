@@ -12,6 +12,12 @@ link produce an extra paired bit that no single engine can hold?*
 [github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits](https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits)
 · **Who did what** [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
 
+**v0.2.2 (2026-12-26):** the results of part 1's Step 2 are called by name, as in part 1 v0.3.1: the
+Two-State Theorem, the Locality Theorem, the Bit Conservation Theorem and the Write Lemma, in the predictions and
+the code comments.
+Only names changed; the predictions exactly as first committed are at commits f2edbc8 (Stage 1) and 4686c7a
+(Stage 2).
+
 ### Start here
 
 | Stage | What it is | Predictions (written first) | Results | Status |

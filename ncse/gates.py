@@ -8,7 +8,7 @@ A **gadget** is a little CSE U (the gate core) coupled under a host part in a CS
   host's period carries at least U's power of 2 (host_ok). So the target becomes w XOR f(controls): the reversible
   (Toffoli) form of the gate f.
 
-Coordinates are Lemma 2's relative states, which the free bit cannot change:
+Coordinates are the Write Lemma's relative states, which the free bit cannot change:
   inside U   r_i = s_i XOR s_anchor * [unit i is top in U]   for each written unit i of U (one per control)
   in V       r_t = s_k XOR s_c0 * [k is top in V]            k = the written unit of V, c0 = V's first carrier
 where s_x is the state of unit x's anchor leaf in the root configuration.
@@ -73,7 +73,7 @@ def _states(tree: Tree, bits):
 def coords(core, host, s) -> tuple[tuple[int, ...], int]:
     """The gadget's own coordinates from the states s of its leaves (core parts, then host), in any configuration
     that contains it: the controls' relative states inside U and the target relation in V. Flipping the gadget's
-    carrier leaves (its free bit, or any outer bit, Theorem 2) leaves them unchanged."""
+    carrier leaves (its free bit, or any outer bit, by the Locality Theorem) leaves them unchanged."""
     Lc = math.lcm(*[p.T for p in core])
     topU = [int(v2(p.T) == v2(Lc)) for p in core]
     aU = anchor(core, list(range(len(core))), Lc)
